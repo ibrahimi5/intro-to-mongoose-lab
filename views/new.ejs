@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add an itemt</title>
+</head>
+<body>
+  <%- include('../partials/nav.ejs') %>
+
+  <h1>Add an item</h1>
+
+  <form action="/items" method="POST">
+    <div>
+      <label for="name"> Item name
+        <input type="text" name="name" id="name" required>
+      </label>
+    </div>
+
+    <div>
+      <label for="price">Price
+        <input type="text" name="price" id="price" required>
+      </label>
+    </div>
+
+    <div>
+      <label for="quantity">quantity
+        <input type="text" name="quantity" id="quantity" required>
+      </label>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+  
+</body>
+</html>
